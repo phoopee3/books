@@ -1,6 +1,34 @@
 {
   "books": [
     {
+      "title": "On the Calculation of Volume V",
+      "subtitle": "",
+      "series_name": "",
+      "series_order": 5,
+      "series_total": 7,
+      "author": "Solvej Balle",
+      "pages": 208,
+      "rating": 0,
+      "start_date": "2099-01-01",
+      "end_date": "2099-01-01",
+      "cover": "https://cdn.jasonlawton.com/books/on-the-calculation-of-volume-v.jpg",
+      "description": " It’s been a while since Tara Selter was all alone in her repeating November day. It’s been even longer since she was one half of a unit called T&T Selter, an antiquarian book dealership she ran with her beloved husband Thomas. Her hazy days of confusion are behind her, and so are her desperate and doomed attempts to reattach herself to linear time. Tara has begun to settle into a new life, with new habits, and new people, and so have the many other time-trapped individuals who have joined her along the way. And yet we can’t help but wonder whether she and her fellow travelers will ever find their way out of a trap so inexplicable and profound―and will they even still want to? In Balle’s hands the time loop becomes a parable of loss, longing, marital loneliness, and our own mortality. With gradual, breathtaking power, Balle deftly explores a series of existential and philosophical questions, and grapples with the form of the novel itself, charging full steam ahead in reinventing and reinvigorating its possibilities.",
+      "notes": "",
+      "tags": [
+        "to-read",
+        "fiction",
+        "literary",
+        "speculative-fiction",
+        "mysterious",
+        "reflective",
+        "slow-paced"
+      ],
+      "links": {
+        "amazon": "https://www.amazon.com/Calculation-Book-V-Solvej-Balle/dp/081124038X",
+        "bookshop.org": "https://bookshop.org/p/books/on-the-calculation-of-volume-book-v-solvej-balle/f03ac57283a45099?ean=9780811240383"
+      }
+    },
+    {
       "title": "Krampus the Yule Lord",
       "subtitle": "",
       "series_name": "",
@@ -8,14 +36,13 @@
       "series_total": 0,
       "author": "Brom",
       "pages": 368,
-      "rating": 0,
+      "rating": 3,
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
       "cover": "https://cdn.jasonlawton.com/books/krampus.jpg",
       "description": "Acclaimed author and artist Brom raised eyebrows and pulse rates with The Child Thief, his grim, brilliantly audacious, gorgeously illustrated reimagining of the Peter Pan legend. So what does this innovative fantasist do for an encore? He tinkers darkly with the beloved mythology of Santa Claus.\n\nSet in the mountains of Appalachia, Krampus the Yule Lord is a twisted fairytale steeped in folk horror about a failed West Virginia songwriter who gets ensnared on Christmas Eve in an eternal war between a not-so-saintly Saint Nick and his dark enemy Krampus, aka Black Peter, an ancient trickster demon. This dark fantasy novel is Gregory Maguire (Wicked) meets Susanna Clarke (Jonathan Strange & Mr. Norrell) in the realm of Guillermo Del Toro’s Pan’s Labyrinth, as Clive Barker (Mr. B. Gone) works his dark sorcery from the shadows. Once again featuring Brom’s chillingly beautiful artwork throughout, Krampus the Yule Lord is a feast of wonder straight from the kitchen of Sweeney Todd.",
-      "notes": "",
+      "notes": "There's a lot going on in this book. It's horror, it's heartfelt, it wants to be a lot of things. I think it takes some big swings, and doesn't necessarily miss, but doesn't knock it out of the park either.",
       "tags": [
-        "currently-reading",
         "fiction",
         "fantasy",
         "horror",
@@ -153,13 +180,13 @@
       "author": " Tom Sweterlitsch",
       "pages": 400,
       "rating": 0,
-      "start_date": "2099-01-01",
-      "end_date": "2099-01-01",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
       "cover": "https://cdn.jasonlawton.com/books/gone-world.jpg",
       "description": "",
       "notes": "",
       "tags": [
-        "to-read",
+        "currently-reading",
         "fiction",
         "mystery",
         "science-fiction",
