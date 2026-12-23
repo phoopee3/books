@@ -1,6 +1,35 @@
 {
   "books": [
     {
+      "title": "The Employees",
+      "subtitle": "",
+      "series_name": "",
+      "series_order": 0,
+      "series_total": 0,
+      "author": "Olga Ravn",
+      "pages": 144,
+      "rating": 0,
+      "start_date": "2099-01-01",
+      "end_date": "2099-01-01",
+      "cover": "https://cdn.jasonlawton.com/books/employees.jpg",
+      "description": "On the Six-Thousand Ship, things have started to feel changed. Since bringing aboard a number of strange objects from a newly discovered planet, the crew – both human and humanoid – have begun to feel a yearning. They want to be near the objects, to feel them pressed against their skin, but they also all now feel a curious new hunger for home: Earth, that place many cannot even remember.\n\nThe Board of Directors are eager to understand more, and so instruct a commission to interview each of the employees. Those who are born dream of soil, the smell of warm asphalt, the sound of animals and birds. Those who are made know only what is programmed, and yet feel it deeply, truly. As their testimonies accumulate, a tapestry of longing and quiet rebellion emerges, blurring the lines between work and life, between human and machine.",
+      "notes": "",
+      "tags": [
+        "to-read",
+        "fiction",
+        "literary",
+        "science-fiction",
+        "dark",
+        "mysterious",
+        "reflective",
+        "fast-paced"
+      ],
+      "links": {
+        "amazon": "https://www.amazon.com/Employees-Olga-Ravn/dp/1405976780",
+        "bookshop.org": "https://bookshop.org/p/books/the-employees-a-workplace-novel-of-the-22nd-century-olga-ravn/7cf4333ce7710767?ean=9780811234825"
+      }
+    },
+    {
       "title": "The Husbands",
       "subtitle": "",
       "series_name": "",
